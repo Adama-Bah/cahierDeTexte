@@ -1,0 +1,158 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/img_9"
+        android:scaleType="centerCrop"
+        android:contentDescription="Image de fond" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#50000000" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:padding="20dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="6dp"
+                android:backgroundTint="#FFFFFF">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="➕ Ajouter une matière"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="#333333"
+                        android:layout_marginBottom="16dp" />
+
+                    <!-- Champ Nom -->
+                    <EditText
+                        android:id="@+id/editNomMatiere"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Nom de la matière"
+                        android:drawableStart="@drawable/ic_book"
+                        android:padding="12dp"
+                        android:background="@drawable/edittext_bg"
+                        android:layout_marginBottom="4dp"
+                        android:textColor="#000000"
+                        android:textColorHint="#666666" />
+
+                    <TextView
+                        android:id="@+id/textErrorNom"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Veuillez entrer un nom de matière"
+                        android:textColor="#D50000"
+                        android:textSize="14sp"
+                        android:visibility="gone"
+                        android:layout_marginBottom="8dp" />
+
+                    <!-- Champ UE -->
+                    <Spinner
+                        android:id="@+id/spinnerUe"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/edittext_bg"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:id="@+id/textErrorUe"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Veuillez sélectionner une UE"
+                        android:textColor="#D50000"
+                        android:textSize="14sp"
+                        android:visibility="gone"
+                        android:layout_marginBottom="8dp" />
+
+                    <!-- Champ Professeur -->
+                    <EditText
+                        android:id="@+id/editProfesseur"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Professeur titulaire"
+                        android:drawableStart="@drawable/ic_person"
+                        android:padding="12dp"
+                        android:background="@drawable/edittext_bg"
+                        android:layout_marginBottom="4dp"
+                        android:textColor="#000000"
+                        android:textColorHint="#666666" />
+
+                    <TextView
+                        android:id="@+id/textErrorProf"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Veuillez entrer le nom du professeur"
+                        android:textColor="#D50000"
+                        android:textSize="14sp"
+                        android:visibility="gone"
+                        android:layout_marginBottom="8dp" />
+
+                    <!-- Champ Volume -->
+                    <EditText
+                        android:id="@+id/editVolumeHoraire"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Volume horaire"
+                        android:drawableStart="@drawable/ic_time"
+                        android:inputType="number"
+                        android:padding="12dp"
+                        android:background="@drawable/edittext_bg"
+                        android:layout_marginBottom="4dp"
+                        android:textColor="#000000"
+                        android:textColorHint="#666666" />
+
+                    <TextView
+                        android:id="@+id/textErrorVolume"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Veuillez entrer un volume horaire valide"
+                        android:textColor="#D50000"
+                        android:textSize="14sp"
+                        android:visibility="gone"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Bouton -->
+                    <Button
+                        android:id="@+id/btnAjouterMatiere"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="💾 Ajouter la matière"
+                        android:backgroundTint="#4CAF50"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:padding="12dp" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+</FrameLayout>

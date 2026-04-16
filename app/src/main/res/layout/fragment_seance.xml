@@ -1,0 +1,133 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Image de fond -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/img_9"
+        android:scaleType="centerCrop"
+        android:contentDescription="Image de fond" />
+
+    <!-- Overlay sombre semi-transparent -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#50000000" />
+
+    <!-- Contenu défilant et centré -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <!-- CardView contenant le formulaire -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:padding="20dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="6dp"
+                android:backgroundTint="#FFFFFF">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Titre -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📝 Ajouter une séance"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="#333333"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="16dp" />
+
+                    <!-- Spinner Matière stylé -->
+                    <Spinner
+                        android:id="@+id/spinnerMatiere"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/edittext_bg"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Date du cours -->
+                    <EditText
+                        android:id="@+id/editDateCours"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Date du cours"
+                        android:padding="12dp"
+                        android:background="@drawable/edittext_bg"
+                        android:textColor="#000000"
+                        android:textColorHint="#666666"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Heure de début -->
+                    <EditText
+                        android:id="@+id/editHeureDebut"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Heure de début"
+                        android:padding="12dp"
+                        android:background="@drawable/edittext_bg"
+                        android:textColor="#000000"
+                        android:textColorHint="#666666"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Durée -->
+                    <EditText
+                        android:id="@+id/editDuree"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Durée (heures)"
+                        android:inputType="number"
+                        android:padding="12dp"
+                        android:background="@drawable/edittext_bg"
+                        android:textColor="#000000"
+                        android:textColorHint="#666666"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Contenu du cours -->
+                    <EditText
+                        android:id="@+id/editContenu"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Contenu du cours"
+                        android:padding="12dp"
+                        android:background="@drawable/edittext_bg"
+                        android:textColor="#000000"
+                        android:textColorHint="#666666"
+                        android:layout_marginBottom="16dp" />
+
+                    <!-- Bouton Ajouter -->
+                    <Button
+                        android:id="@+id/btnAjouterSeance"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="💾 Ajouter la séance"
+                        android:backgroundTint="#4CAF50"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:padding="12dp" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+</FrameLayout>

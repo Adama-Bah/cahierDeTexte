@@ -1,0 +1,112 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Image de fond -->
+    <ImageView
+        android:id="@+id/backgroundImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/img_3" />
+
+    <!-- Overlay sombre pour faire ressortir l'image -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000" /> <!-- noir transparent -->
+
+    <!-- Formulaire centré -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:background="#AAFFFFFF"> <!-- fond blanc transparent pour contraste -->
+
+        <!-- Champ Nom -->
+        <EditText
+            android:id="@+id/editNom"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:hint="Nom"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:background="@drawable/edittext_background"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Champ Prénom -->
+        <EditText
+            android:id="@+id/Prenom"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:hint="Prénom"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:background="@drawable/edittext_background"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Champ Email -->
+        <EditText
+            android:id="@+id/editEmailRegister"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:background="@drawable/edittext_background"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Champ Mot de passe avec œil -->
+        <RelativeLayout
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <EditText
+                android:id="@+id/editPasswordRegister"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Mot de passe"
+                android:inputType="textPassword"
+                android:textColor="#000000"
+                android:textColorHint="#666666"
+                android:background="@drawable/edittext_background"
+                android:padding="12dp"
+                android:paddingEnd="40dp" />
+
+            <ImageView
+                android:id="@+id/eyeToggle"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_eye_closed"
+                android:contentDescription="Afficher mot de passe"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="4dp" />
+        </RelativeLayout>
+
+        <!-- Bouton Créer un compte -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="Créer un compte"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Bouton Aller à Login -->
+        <Button
+            android:id="@+id/btnGoToLogin"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="Se connecter"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+</FrameLayout>

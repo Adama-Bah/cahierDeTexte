@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    card_view:cardCornerRadius="12dp"
+    card_view:cardElevation="6dp"
+    android:backgroundTint="#AAFFFFFF"> <!-- semi-transparent pour lisibilité -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Nom de la matière -->
+        <TextView
+            android:id="@+id/txtNomMatiere"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nom Matière"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"/>
+
+        <!-- Trait de séparation -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DDDDDD"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Volume total -->
+        <TextView
+            android:id="@+id/txtVolumeTotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Volume total : 36 h"
+            android:textSize="14sp"
+            android:textColor="@android:color/black"/>
+
+        <!-- Heures effectuées -->
+        <TextView
+            android:id="@+id/txtHeuresEffectuees"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Heures effectuées : 12 h"
+            android:textSize="14sp"
+            android:textColor="@android:color/black"/>
+
+        <!-- Heures restantes -->
+        <TextView
+            android:id="@+id/txtHeuresRestantes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Heures restantes : 24 h"
+            android:textSize="14sp"
+            android:textColor="@android:color/black"/>
+
+        <!-- Statut -->
+        <TextView
+            android:id="@+id/txtStatut"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="En cours"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
